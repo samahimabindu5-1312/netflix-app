@@ -1,0 +1,45 @@
+.home-page {
+  padding-bottom: 3rem;
+}
+
+.home-search {
+  padding: 1.5rem 2rem;
+}
+
+.home-section {
+  margin-bottom: 2rem;
+}
+
+.home-section-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding: 0 2rem;
+}
+
+.home-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+}
+
+.home-empty p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-empty small {
+  font-size: 0.9rem;
+}
+
+.home-error {
+  text-align: center;
+  padding: 2rem;
+  color: var(--error);
+}
+
+.loading-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+}
